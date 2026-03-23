@@ -1,3 +1,9 @@
+## Version 1.00.04
+- Some minor changes over the UI helpers.
+- Some minor changes over the translations.
+
+---
+
 ## Version 1.00.03
 - Some minor changes over the translations.
 
