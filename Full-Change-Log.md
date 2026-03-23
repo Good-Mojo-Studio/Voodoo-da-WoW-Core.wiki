@@ -1,0 +1,18 @@
+## Version 1.00.03
+- Some minor changes over the translations.
+
+---
+
+## Version 1.00.02
+- Some minor changes over the button of the UI helpers
+- Some minor changes over the fonts of the UI helpers
+
+---
+
+## Version 1.00.01
+- Some minor changes over the UI helpers
+
+---
+
+## Version 1.00.00
+- Where all begun
