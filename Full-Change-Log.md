@@ -1,3 +1,8 @@
+## Version 1.00.05
+- Minor changes over the .toc file.
+
+---
+
 ## Version 1.00.04
 - Some minor changes over the UI helpers.
 - Some minor changes over the translations.
