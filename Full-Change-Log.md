@@ -1,3 +1,8 @@
+## Version 1.00.07
+- More changes over the colors of the addons
+
+---
+
 ## Version 1.00.06
 - Minor changes over the colors of the addons
 
