@@ -1,3 +1,11 @@
+## Version 1.00.08
+- Minor changes over the .toc file.
+- Some minor changes over the UI helpers.
+- Some minor changes over the translations.
+- Some media files were added.
+
+---
+
 ## Version 1.00.07
 - More changes over the colors of the addons
 
