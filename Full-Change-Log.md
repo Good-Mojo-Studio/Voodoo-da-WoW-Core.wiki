@@ -1,3 +1,10 @@
+## Version 1.00.10
+- .toc file has been updated; Addon works with version: 12.01.00
+- Some minor changes over the UI helpers.
+- Some minor changes over the translations.
+
+---
+
 ## Version 1.00.09
 - Some minor changes over the UI helpers.
 - Some minor changes over the translations.
