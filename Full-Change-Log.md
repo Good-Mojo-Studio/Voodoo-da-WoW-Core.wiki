@@ -1,3 +1,9 @@
+## Version 1.00.11
+- .toc file has been updated; Addon works with version: 12.01.05
+- Bug extermination; No more lua errors about the color class
+
+---
+
 ## Version 1.00.10
 - .toc file has been updated; Addon works with version: 12.01.00
 - Some minor changes over the UI helpers.
